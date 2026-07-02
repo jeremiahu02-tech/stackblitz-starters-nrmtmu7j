@@ -1,0 +1,8 @@
+{
+  "appId": "com.richieprimedesigns.primetennis",
+  "appName": "PRIME TENNIS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

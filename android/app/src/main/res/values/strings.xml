@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PRIME TENNIS</string>
+    <string name="title_activity_main">PRIME TENNIS</string>
+    <string name="package_name">com.richieprimedesigns.primetennis</string>
+    <string name="custom_url_scheme">com.richieprimedesigns.primetennis</string>
+</resources>
